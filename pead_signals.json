@@ -1,10 +1,10 @@
 {
   "health": {
-    "timestamp": "2026-11-23 08:30 UTC",
-    "tickers_checked": 15,
+    "timestamp": "2026-11-30 09:21 UTC",
+    "tickers_checked": 7,
     "new_signals": 1,
-    "total_signals": 2,
-    "expired_removed": 1,
+    "total_signals": 3,
+    "expired_removed": 0,
     "sue_threshold": 1.5,
     "hold_days": 60,
     "elapsed_seconds": 118.8
@@ -39,6 +39,21 @@
       "history_quarters": 3,
       "buy_score_boost": 10,
       "as_of": "2026-11-16"
+    },
+    "DELL": {
+      "ticker": "DELL",
+      "announce_date": "2026-11-24",
+      "expires_at": "2027-01-23",
+      "sue": 2.822,
+      "surprise": 2.705,
+      "actual_eps": 9.45,
+      "estimate_eps": 6.745,
+      "std_dev": 0.9585,
+      "std_dev_floored": false,
+      "date_source": "calendar",
+      "history_quarters": 3,
+      "buy_score_boost": 10,
+      "as_of": "2026-11-30"
     }
   }
 }

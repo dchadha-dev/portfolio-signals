@@ -1,94 +1,16 @@
 {
   "health": {
-    "timestamp": "2026-11-23 08:43 UTC",
+    "timestamp": "2026-11-30 09:33 UTC",
     "insider_fetch_ok": true,
     "politician_fetch_ok": true,
     "n_insider_signals": 6,
     "n_politician_signals": 0,
     "n_combined_signals": 6,
-    "elapsed_seconds": 219.4,
+    "elapsed_seconds": 193.9,
     "retry_required": false,
     "retry_reason": []
   },
   "signals": {
-    "TSM": {
-      "buy_score_boost": 20,
-      "insider_score": 20,
-      "politician_score": 0,
-      "insider_n": 2,
-      "insider_cluster": true,
-      "politician_n": 0,
-      "politician_cluster": false,
-      "reporting_lag_days": null,
-      "insider_buys": [
-        {
-          "ticker": "TSM",
-          "date": "2026-11-20",
-          "value_usd": 121140,
-          "shares": 2000,
-          "price": 60.57,
-          "name": "Lu Lee-Chung",
-          "title": "Officer, VP",
-          "is_cluster": true
-        },
-        {
-          "ticker": "TSM",
-          "date": "2026-11-20",
-          "value_usd": 181710,
-          "shares": 3000,
-          "price": 60.57,
-          "name": "Lu Lee-Chung",
-          "title": "Officer, VP",
-          "is_cluster": true
-        },
-        {
-          "ticker": "TSM",
-          "date": "2026-11-18",
-          "value_usd": 500039,
-          "shares": 1375,
-          "price": 363.67,
-          "name": "BURNS URSULA M",
-          "title": "Director",
-          "is_cluster": true
-        }
-      ],
-      "politician_trades": [],
-      "as_of": "2026-11-23"
-    },
-    "ENPH": {
-      "buy_score_boost": 20,
-      "insider_score": 20,
-      "politician_score": 0,
-      "insider_n": 2,
-      "insider_cluster": true,
-      "politician_n": 0,
-      "politician_cluster": false,
-      "reporting_lag_days": null,
-      "insider_buys": [
-        {
-          "ticker": "ENPH",
-          "date": "2026-11-03",
-          "value_usd": 30590,
-          "shares": 1000,
-          "price": 30.59,
-          "name": "Trivedi Shanker",
-          "title": "Director",
-          "is_cluster": true
-        },
-        {
-          "ticker": "ENPH",
-          "date": "2026-11-02",
-          "value_usd": 267514,
-          "shares": 10000,
-          "price": 26.75,
-          "name": "Kothandaraman Badrinarayanan",
-          "title": "Director, Officer, President & CEO",
-          "is_cluster": true
-        }
-      ],
-      "politician_trades": [],
-      "as_of": "2026-11-23"
-    },
     "KEEL": {
       "buy_score_boost": 20,
       "insider_score": 20,
@@ -141,73 +63,9 @@
         }
       ],
       "politician_trades": [],
-      "as_of": "2026-11-23"
+      "as_of": "2026-11-30"
     },
-    "TEAM": {
-      "buy_score_boost": 10,
-      "insider_score": 10,
-      "politician_score": 0,
-      "insider_n": 1,
-      "insider_cluster": false,
-      "politician_n": 0,
-      "politician_cluster": false,
-      "reporting_lag_days": null,
-      "insider_buys": [
-        {
-          "ticker": "TEAM",
-          "date": "2026-11-20",
-          "value_usd": 65741,
-          "shares": 470,
-          "price": 139.87,
-          "name": "Cannon-Brookes Michael",
-          "title": "Director, Officer, TenPercentOwner, CEO, Co-Founder",
-          "is_cluster": false
-        },
-        {
-          "ticker": "TEAM",
-          "date": "2026-11-20",
-          "value_usd": 889274,
-          "shares": 6400,
-          "price": 138.95,
-          "name": "Cannon-Brookes Michael",
-          "title": "Director, Officer, TenPercentOwner, CEO, Co-Founder",
-          "is_cluster": false
-        },
-        {
-          "ticker": "TEAM",
-          "date": "2026-11-20",
-          "value_usd": 382938,
-          "shares": 2775,
-          "price": 138.0,
-          "name": "Cannon-Brookes Michael",
-          "title": "Director, Officer, TenPercentOwner, CEO, Co-Founder",
-          "is_cluster": false
-        },
-        {
-          "ticker": "TEAM",
-          "date": "2026-11-20",
-          "value_usd": 129592,
-          "shares": 945,
-          "price": 137.13,
-          "name": "Cannon-Brookes Michael",
-          "title": "Director, Officer, TenPercentOwner, CEO, Co-Founder",
-          "is_cluster": false
-        },
-        {
-          "ticker": "TEAM",
-          "date": "2026-11-20",
-          "value_usd": 180139,
-          "shares": 1329,
-          "price": 135.54,
-          "name": "Cannon-Brookes Michael",
-          "title": "Director, Officer, TenPercentOwner, CEO, Co-Founder",
-          "is_cluster": false
-        }
-      ],
-      "politician_trades": [],
-      "as_of": "2026-11-23"
-    },
-    "APLD": {
+    "ENPH": {
       "buy_score_boost": 20,
       "insider_score": 20,
       "politician_score": 0,
@@ -218,28 +76,28 @@
       "reporting_lag_days": null,
       "insider_buys": [
         {
-          "ticker": "APLD",
-          "date": "2026-10-19",
-          "value_usd": 1006686,
-          "shares": 55803,
-          "price": 18.04,
-          "name": "Cummins Wes",
-          "title": "Director, Officer, CEO; Chairman",
+          "ticker": "ENPH",
+          "date": "2026-11-03",
+          "value_usd": 30590,
+          "shares": 1000,
+          "price": 30.59,
+          "name": "Trivedi Shanker",
+          "title": "Director",
           "is_cluster": true
         },
         {
-          "ticker": "APLD",
-          "date": "2026-10-19",
-          "value_usd": 5658000,
-          "shares": 300000,
-          "price": 18.86,
-          "name": "Zhang Jason Gechen",
-          "title": "Officer, President",
+          "ticker": "ENPH",
+          "date": "2026-11-02",
+          "value_usd": 267514,
+          "shares": 10000,
+          "price": 26.75,
+          "name": "Kothandaraman Badrinarayanan",
+          "title": "Director, Officer, President & CEO",
           "is_cluster": true
         }
       ],
       "politician_trades": [],
-      "as_of": "2026-11-23"
+      "as_of": "2026-11-30"
     },
     "NBIS": {
       "buy_score_boost": 10,
@@ -303,7 +161,149 @@
         }
       ],
       "politician_trades": [],
-      "as_of": "2026-11-23"
+      "as_of": "2026-11-30"
+    },
+    "TSM": {
+      "buy_score_boost": 20,
+      "insider_score": 20,
+      "politician_score": 0,
+      "insider_n": 2,
+      "insider_cluster": true,
+      "politician_n": 0,
+      "politician_cluster": false,
+      "reporting_lag_days": null,
+      "insider_buys": [
+        {
+          "ticker": "TSM",
+          "date": "2026-11-20",
+          "value_usd": 121140,
+          "shares": 2000,
+          "price": 60.57,
+          "name": "Lu Lee-Chung",
+          "title": "Officer, VP",
+          "is_cluster": true
+        },
+        {
+          "ticker": "TSM",
+          "date": "2026-11-20",
+          "value_usd": 181710,
+          "shares": 3000,
+          "price": 60.57,
+          "name": "Lu Lee-Chung",
+          "title": "Officer, VP",
+          "is_cluster": true
+        },
+        {
+          "ticker": "TSM",
+          "date": "2026-11-18",
+          "value_usd": 500039,
+          "shares": 1375,
+          "price": 363.67,
+          "name": "BURNS URSULA M",
+          "title": "Director",
+          "is_cluster": true
+        }
+      ],
+      "politician_trades": [],
+      "as_of": "2026-11-30"
+    },
+    "TEAM": {
+      "buy_score_boost": 10,
+      "insider_score": 10,
+      "politician_score": 0,
+      "insider_n": 1,
+      "insider_cluster": false,
+      "politician_n": 0,
+      "politician_cluster": false,
+      "reporting_lag_days": null,
+      "insider_buys": [
+        {
+          "ticker": "TEAM",
+          "date": "2026-11-25",
+          "value_usd": 520698,
+          "shares": 3800,
+          "price": 137.03,
+          "name": "Cannon-Brookes Michael",
+          "title": "Director, Officer, TenPercentOwner, CEO, Co-Founder",
+          "is_cluster": false
+        },
+        {
+          "ticker": "TEAM",
+          "date": "2026-11-25",
+          "value_usd": 129917,
+          "shares": 900,
+          "price": 144.35,
+          "name": "Cannon-Brookes Michael",
+          "title": "Director, Officer, TenPercentOwner, CEO, Co-Founder",
+          "is_cluster": false
+        },
+        {
+          "ticker": "TEAM",
+          "date": "2026-11-25",
+          "value_usd": 71731,
+          "shares": 500,
+          "price": 143.46,
+          "name": "Cannon-Brookes Michael",
+          "title": "Director, Officer, TenPercentOwner, CEO, Co-Founder",
+          "is_cluster": false
+        },
+        {
+          "ticker": "TEAM",
+          "date": "2026-11-25",
+          "value_usd": 324729,
+          "shares": 2300,
+          "price": 141.19,
+          "name": "Cannon-Brookes Michael",
+          "title": "Director, Officer, TenPercentOwner, CEO, Co-Founder",
+          "is_cluster": false
+        },
+        {
+          "ticker": "TEAM",
+          "date": "2026-11-25",
+          "value_usd": 271255,
+          "shares": 2000,
+          "price": 135.63,
+          "name": "Cannon-Brookes Michael",
+          "title": "Director, Officer, TenPercentOwner, CEO, Co-Founder",
+          "is_cluster": false
+        }
+      ],
+      "politician_trades": [],
+      "as_of": "2026-11-30"
+    },
+    "APLD": {
+      "buy_score_boost": 20,
+      "insider_score": 20,
+      "politician_score": 0,
+      "insider_n": 2,
+      "insider_cluster": true,
+      "politician_n": 0,
+      "politician_cluster": false,
+      "reporting_lag_days": null,
+      "insider_buys": [
+        {
+          "ticker": "APLD",
+          "date": "2026-10-19",
+          "value_usd": 1006686,
+          "shares": 55803,
+          "price": 18.04,
+          "name": "Cummins Wes",
+          "title": "Director, Officer, CEO; Chairman",
+          "is_cluster": true
+        },
+        {
+          "ticker": "APLD",
+          "date": "2026-10-19",
+          "value_usd": 5658000,
+          "shares": 300000,
+          "price": 18.86,
+          "name": "Zhang Jason Gechen",
+          "title": "Officer, President",
+          "is_cluster": true
+        }
+      ],
+      "politician_trades": [],
+      "as_of": "2026-11-30"
     }
   }
 }
