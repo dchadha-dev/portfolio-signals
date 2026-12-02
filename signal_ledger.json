@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-02 08:22 UTC",
+ "updated": "2026-12-02 17:56 UTC",
  "note": "excess = ticker return minus equal-weight scanner universe over the same trading days, in %",
  "summary": {},
  "state": {
   "DELL": "WATCH",
   "HPE": "FW BLOCKED",
   "PANW": "HOLD",
-  "ARKG": "FW BLOCKED",
+  "ARKG": "WATCH",
   "MU": "HOLD",
   "LSCC": "WATCH",
   "FIVN": "WATCH",
@@ -26,7 +26,7 @@
   "INTU": "HOLD",
   "005930": "HOLD",
   "MRVL": "HOLD",
-  "MPWR": "WATCH",
+  "MPWR": "HOLD",
   "TSEM": "HOLD",
   "WDC": "HOLD",
   "STX": "HOLD",
@@ -1068,6 +1068,18 @@
    "buy_score": 60,
    "sell_score": 2.9,
    "framework_score": 36,
+   "is_holding": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "ARKG",
+   "label": "WATCH",
+   "from": "FW BLOCKED",
+   "date": "2026-12-02",
+   "price": 45.92,
+   "buy_score": 65,
+   "sell_score": 6.7,
+   "framework_score": 40,
    "is_holding": false,
    "outcomes": {}
   }
