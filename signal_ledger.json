@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02 17:56 UTC",
+ "updated": "2026-12-03 13:02 UTC",
  "note": "excess = ticker return minus equal-weight scanner universe over the same trading days, in %",
  "summary": {},
  "state": {
@@ -10,9 +10,9 @@
   "MU": "HOLD",
   "LSCC": "WATCH",
   "FIVN": "WATCH",
-  "AMD": "FW BLOCKED",
+  "AMD": "WATCH",
   "TEAM": "WATCH",
-  "CRWD": "WATCH",
+  "CRWD": "HOLD",
   "VLO": "FW BLOCKED",
   "CSCO": "WATCH",
   "QTUM": "HOLD",
@@ -1081,6 +1081,18 @@
    "sell_score": 6.7,
    "framework_score": 40,
    "is_holding": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "AMD",
+   "label": "WATCH",
+   "from": "FW BLOCKED",
+   "date": "2026-12-02",
+   "price": 457.75,
+   "buy_score": 70,
+   "sell_score": 8.2,
+   "framework_score": 51,
+   "is_holding": true,
    "outcomes": {}
   }
  ]
