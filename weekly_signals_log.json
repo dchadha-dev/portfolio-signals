@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04 11:21 UTC",
+  "last_updated": "2026-12-04 19:32 UTC",
   "entries": [
     {
       "ticker": "AMD",
@@ -14,8 +14,8 @@
       "fdfv3": false,
       "is_holding": true,
       "status": "active",
-      "current_score": 80,
-      "current_price": 490.43,
+      "current_score": 70,
+      "current_price": 453.47,
       "expire_reason": null,
       "expire_detail": null,
       "expired_at": null
@@ -34,7 +34,7 @@
       "is_holding": false,
       "status": "active",
       "current_score": 90,
-      "current_price": 48.01,
+      "current_price": 46.54,
       "expire_reason": null,
       "expire_detail": null,
       "expired_at": null
@@ -53,7 +53,7 @@
       "is_holding": true,
       "status": "active",
       "current_score": 59,
-      "current_price": 201.15,
+      "current_price": 194.6,
       "expire_reason": null,
       "expire_detail": null,
       "expired_at": null
@@ -110,7 +110,7 @@
       "is_holding": true,
       "status": "active",
       "current_score": 65,
-      "current_price": 142.33,
+      "current_price": 137.23,
       "expire_reason": null,
       "expire_detail": null,
       "expired_at": null
@@ -167,7 +167,7 @@
       "is_holding": false,
       "status": "active",
       "current_score": 65,
-      "current_price": 109.06,
+      "current_price": 108.86,
       "expire_reason": null,
       "expire_detail": null,
       "expired_at": null
@@ -185,8 +185,8 @@
       "fdfv3": false,
       "is_holding": true,
       "status": "active",
-      "current_score": 100,
-      "current_price": 376.18,
+      "current_score": 79,
+      "current_price": 360.89,
       "expire_reason": null,
       "expire_detail": null,
       "expired_at": null
@@ -224,7 +224,7 @@
       "is_holding": false,
       "status": "active",
       "current_score": 70,
-      "current_price": 227.18,
+      "current_price": 218.12,
       "expire_reason": null,
       "expire_detail": null,
       "expired_at": null
@@ -242,8 +242,8 @@
       "fdfv3": false,
       "is_holding": true,
       "status": "active",
-      "current_score": 65,
-      "current_price": 376.05,
+      "current_score": 55,
+      "current_price": 360.45,
       "expire_reason": null,
       "expire_detail": null,
       "expired_at": null
@@ -262,7 +262,7 @@
       "is_holding": false,
       "status": "active",
       "current_score": 60,
-      "current_price": 25.54,
+      "current_price": 25.82,
       "expire_reason": null,
       "expire_detail": null,
       "expired_at": null
@@ -280,8 +280,8 @@
       "fdfv3": false,
       "is_holding": false,
       "status": "active",
-      "current_score": 65,
-      "current_price": 45.95,
+      "current_score": 80,
+      "current_price": 45.12,
       "expire_reason": null,
       "expire_detail": null,
       "expired_at": null
@@ -299,8 +299,8 @@
       "fdfv3": false,
       "is_holding": true,
       "status": "active",
-      "current_score": 65,
-      "current_price": 45.95,
+      "current_score": 80,
+      "current_price": 45.12,
       "expire_reason": null,
       "expire_detail": null,
       "expired_at": null
@@ -317,12 +317,12 @@
       "framework_score": 73,
       "fdfv3": false,
       "is_holding": true,
-      "status": "active",
+      "status": "expired",
       "current_score": 70,
       "current_price": 761.1,
-      "expire_reason": null,
-      "expire_detail": null,
-      "expired_at": null
+      "expire_reason": "trend_broken",
+      "expire_detail": "closed below the 200d MA",
+      "expired_at": "2026-12-04 19:32"
     },
     {
       "ticker": "QTUM",
@@ -336,12 +336,12 @@
       "framework_score": 87,
       "fdfv3": false,
       "is_holding": true,
-      "status": "active",
+      "status": "expired",
       "current_score": 60,
       "current_price": 133.29,
-      "expire_reason": null,
-      "expire_detail": null,
-      "expired_at": null
+      "expire_reason": "trend_broken",
+      "expire_detail": "closed below the 200d MA",
+      "expired_at": "2026-12-04 19:32"
     }
   ]
 }
