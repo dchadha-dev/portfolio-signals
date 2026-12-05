@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04 19:32 UTC",
+ "updated": "2026-12-05 03:56 UTC",
  "note": "excess = ticker return minus equal-weight scanner universe over the same trading days, in %",
  "summary": {},
  "state": {
@@ -26,7 +26,7 @@
   "INTU": "HOLD",
   "005930": "HOLD",
   "MRVL": "HOLD",
-  "MPWR": "HOLD",
+  "MPWR": "WATCH",
   "TSEM": "HOLD",
   "WDC": "HOLD",
   "STX": "HOLD",
@@ -1177,6 +1177,18 @@
    "sell_score": 7.7,
    "framework_score": 51,
    "is_holding": true,
+   "outcomes": {}
+  },
+  {
+   "ticker": "MPWR",
+   "label": "WATCH",
+   "from": "HOLD",
+   "date": "2026-12-04",
+   "price": 1339.74,
+   "buy_score": 70,
+   "sell_score": 7.3,
+   "framework_score": 67,
+   "is_holding": false,
    "outcomes": {}
   }
  ]
