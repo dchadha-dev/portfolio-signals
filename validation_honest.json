@@ -1,0 +1,417 @@
+{
+  "generated_at": "2026-12-07T02:14:06Z",
+  "universe_size": 247,
+  "method": "calendar-time, excess vs equal-weight universe",
+  "signals": {
+    "v3 gate = BUY (>=80)": {
+      "group": "buy",
+      "assumed_direction": 1,
+      "hold_5d": {
+        "excess_pct_yr": 38.4,
+        "t_stat": 1.98,
+        "first_half": 39.98,
+        "second_half": 36.83,
+        "avg_names": 10.4,
+        "days": 1555,
+        "from": "2017-12-05",
+        "to": "2026-12-03"
+      },
+      "verdict_5d": "no evidence",
+      "hold_63d": {
+        "excess_pct_yr": 71.96,
+        "t_stat": 2.35,
+        "first_half": 119.96,
+        "second_half": 23.96,
+        "avg_names": 20.5,
+        "days": 2220,
+        "from": "2017-10-09",
+        "to": "2026-12-03"
+      },
+      "verdict_63d": "SUPPORTED",
+      "hold_252d": {
+        "excess_pct_yr": 41.52,
+        "t_stat": 2.52,
+        "first_half": 67.84,
+        "second_half": 15.2,
+        "avg_names": 39.1,
+        "days": 2236,
+        "from": "2017-10-09",
+        "to": "2026-12-03"
+      },
+      "verdict_252d": "SUPPORTED"
+    },
+    "v3 deep dip (>=90)": {
+      "group": "buy",
+      "assumed_direction": 1,
+      "hold_5d": {
+        "excess_pct_yr": 34.9,
+        "t_stat": 1.45,
+        "first_half": 26.91,
+        "second_half": 42.87,
+        "avg_names": 8.2,
+        "days": 1219,
+        "from": "2018-01-17",
+        "to": "2026-12-03"
+      },
+      "verdict_5d": "no evidence",
+      "hold_63d": {
+        "excess_pct_yr": 159.44,
+        "t_stat": 1.73,
+        "first_half": 283.05,
+        "second_half": 35.95,
+        "avg_names": 14.4,
+        "days": 1909,
+        "from": "2018-01-11",
+        "to": "2026-12-03"
+      },
+      "verdict_63d": "no evidence",
+      "hold_252d": {
+        "excess_pct_yr": 90.03,
+        "t_stat": 2.18,
+        "first_half": 157.85,
+        "second_half": 22.21,
+        "avg_names": 23.9,
+        "days": 2166,
+        "from": "2018-01-11",
+        "to": "2026-12-03"
+      },
+      "verdict_252d": "SUPPORTED"
+    },
+    "v3 WATCH (60-79)": {
+      "group": "buy",
+      "assumed_direction": 1,
+      "hold_5d": {
+        "excess_pct_yr": 34.27,
+        "t_stat": 3.34,
+        "first_half": 48.77,
+        "second_half": 19.79,
+        "avg_names": 15.7,
+        "days": 2175,
+        "from": "2017-09-20",
+        "to": "2026-12-03"
+      },
+      "verdict_5d": "SUPPORTED",
+      "hold_63d": {
+        "excess_pct_yr": 27.84,
+        "t_stat": 3.09,
+        "first_half": 45.26,
+        "second_half": 10.43,
+        "avg_names": 45.2,
+        "days": 2265,
+        "from": "2017-09-20",
+        "to": "2026-12-03"
+      },
+      "verdict_63d": "SUPPORTED",
+      "hold_252d": {
+        "excess_pct_yr": 18.85,
+        "t_stat": 3.25,
+        "first_half": 30.73,
+        "second_half": 6.97,
+        "avg_names": 80.0,
+        "days": 2284,
+        "from": "2017-09-20",
+        "to": "2026-12-03"
+      },
+      "verdict_252d": "SUPPORTED"
+    },
+    "old gate, 0-5% above MA": {
+      "group": "buy",
+      "assumed_direction": 1,
+      "hold_5d": {
+        "excess_pct_yr": 2.94,
+        "t_stat": 0.17,
+        "first_half": 12.72,
+        "second_half": -6.83,
+        "avg_names": 5.7,
+        "days": 882,
+        "from": "2017-12-06",
+        "to": "2026-12-03"
+      },
+      "verdict_5d": "no evidence",
+      "hold_63d": {
+        "excess_pct_yr": 92.1,
+        "t_stat": 1.43,
+        "first_half": 177.18,
+        "second_half": 7.03,
+        "avg_names": 15.0,
+        "days": 2030,
+        "from": "2017-11-30",
+        "to": "2026-12-03"
+      },
+      "verdict_63d": "no evidence",
+      "hold_252d": {
+        "excess_pct_yr": 39.49,
+        "t_stat": 1.83,
+        "first_half": 74.57,
+        "second_half": 4.42,
+        "avg_names": 35.4,
+        "days": 2212,
+        "from": "2017-11-30",
+        "to": "2026-12-03"
+      },
+      "verdict_252d": "no evidence"
+    },
+    "dip, below 200d MA": {
+      "group": "buy",
+      "assumed_direction": 1,
+      "hold_5d": {
+        "excess_pct_yr": 11.87,
+        "t_stat": 1.37,
+        "first_half": 16.2,
+        "second_half": 7.53,
+        "avg_names": 67.9,
+        "days": 2327,
+        "from": "2017-09-13",
+        "to": "2026-12-03"
+      },
+      "verdict_5d": "no evidence",
+      "hold_63d": {
+        "excess_pct_yr": 8.32,
+        "t_stat": 1.86,
+        "first_half": 11.65,
+        "second_half": 4.99,
+        "avg_names": 105.5,
+        "days": 2350,
+        "from": "2017-09-13",
+        "to": "2026-12-03"
+      },
+      "verdict_63d": "no evidence",
+      "hold_252d": {
+        "excess_pct_yr": 5.39,
+        "t_stat": 1.83,
+        "first_half": 7.22,
+        "second_half": 3.55,
+        "avg_names": 160.2,
+        "days": 2385,
+        "from": "2017-09-13",
+        "to": "2026-12-03"
+      },
+      "verdict_252d": "no evidence"
+    },
+    "dip, weak 12m run": {
+      "group": "buy",
+      "assumed_direction": 1,
+      "hold_5d": {
+        "excess_pct_yr": 17.05,
+        "t_stat": 1.35,
+        "first_half": 17.88,
+        "second_half": 16.23,
+        "avg_names": 9.8,
+        "days": 1613,
+        "from": "2017-09-22",
+        "to": "2026-12-03"
+      },
+      "verdict_5d": "no evidence",
+      "hold_63d": {
+        "excess_pct_yr": 28.27,
+        "t_stat": 2.52,
+        "first_half": 38.61,
+        "second_half": 17.93,
+        "avg_names": 23.7,
+        "days": 2170,
+        "from": "2017-09-22",
+        "to": "2026-12-03"
+      },
+      "verdict_63d": "SUPPORTED",
+      "hold_252d": {
+        "excess_pct_yr": 51.09,
+        "t_stat": 2.34,
+        "first_half": 88.29,
+        "second_half": 13.92,
+        "avg_names": 51.9,
+        "days": 2275,
+        "from": "2017-09-22",
+        "to": "2026-12-03"
+      },
+      "verdict_252d": "SUPPORTED"
+    },
+    "gate + DFV V3 (v2 +25)": {
+      "group": "buy",
+      "assumed_direction": 1,
+      "hold_5d": {
+        "excess_pct_yr": 4.87,
+        "t_stat": 0.19,
+        "first_half": 26.52,
+        "second_half": -16.77,
+        "avg_names": 7.3,
+        "days": 860,
+        "from": "2018-11-01",
+        "to": "2026-12-03"
+      },
+      "verdict_5d": "no evidence",
+      "hold_63d": {
+        "excess_pct_yr": 32.51,
+        "t_stat": 2.36,
+        "first_half": 54.68,
+        "second_half": 10.37,
+        "avg_names": 16.3,
+        "days": 2003,
+        "from": "2017-11-06",
+        "to": "2026-12-03"
+      },
+      "verdict_63d": "SUPPORTED",
+      "hold_252d": {
+        "excess_pct_yr": 55.19,
+        "t_stat": 2.05,
+        "first_half": 98.75,
+        "second_half": 11.63,
+        "avg_names": 32.1,
+        "days": 2210,
+        "from": "2017-11-06",
+        "to": "2026-12-03"
+      },
+      "verdict_252d": "SUPPORTED"
+    },
+    "near 252d high": {
+      "group": "sell",
+      "assumed_direction": -1,
+      "hold_5d": {
+        "excess_pct_yr": -10.07,
+        "t_stat": -2.04,
+        "first_half": -8.24,
+        "second_half": -11.9,
+        "avg_names": 82.1,
+        "days": 2334,
+        "from": "2017-09-13",
+        "to": "2026-12-03"
+      },
+      "verdict_5d": "SUPPORTED",
+      "hold_63d": {
+        "excess_pct_yr": -4.07,
+        "t_stat": -1.34,
+        "first_half": -3.89,
+        "second_half": -4.26,
+        "avg_names": 137.5,
+        "days": 2363,
+        "from": "2017-09-13",
+        "to": "2026-12-03"
+      },
+      "verdict_63d": "no evidence",
+      "hold_252d": {
+        "excess_pct_yr": -1.88,
+        "t_stat": -1.03,
+        "first_half": -0.4,
+        "second_half": -3.35,
+        "avg_names": 190.9,
+        "days": 2385,
+        "from": "2017-09-13",
+        "to": "2026-12-03"
+      },
+      "verdict_252d": "no evidence"
+    },
+    "CMF<0 near high": {
+      "group": "sell",
+      "assumed_direction": -1,
+      "hold_5d": {
+        "excess_pct_yr": -12.73,
+        "t_stat": -2.48,
+        "first_half": -5.23,
+        "second_half": -20.23,
+        "avg_names": 29.0,
+        "days": 2226,
+        "from": "2017-09-13",
+        "to": "2026-12-03"
+      },
+      "verdict_5d": "SUPPORTED",
+      "hold_63d": {
+        "excess_pct_yr": -7.57,
+        "t_stat": -2.2,
+        "first_half": -6.41,
+        "second_half": -8.72,
+        "avg_names": 95.2,
+        "days": 2346,
+        "from": "2017-09-13",
+        "to": "2026-12-03"
+      },
+      "verdict_63d": "SUPPORTED",
+      "hold_252d": {
+        "excess_pct_yr": -2.79,
+        "t_stat": -1.31,
+        "first_half": -0.87,
+        "second_half": -4.71,
+        "avg_names": 164.1,
+        "days": 2385,
+        "from": "2017-09-13",
+        "to": "2026-12-03"
+      },
+      "verdict_252d": "no evidence"
+    },
+    "ATR ext >3.5 near high": {
+      "group": "sell",
+      "assumed_direction": -1,
+      "hold_5d": {
+        "excess_pct_yr": -6.95,
+        "t_stat": -1.44,
+        "first_half": -0.38,
+        "second_half": -13.52,
+        "avg_names": 76.9,
+        "days": 2311,
+        "from": "2017-09-13",
+        "to": "2026-12-03"
+      },
+      "verdict_5d": "no evidence",
+      "hold_63d": {
+        "excess_pct_yr": -3.89,
+        "t_stat": -1.26,
+        "first_half": -3.6,
+        "second_half": -4.18,
+        "avg_names": 133.4,
+        "days": 2359,
+        "from": "2017-09-13",
+        "to": "2026-12-03"
+      },
+      "verdict_63d": "no evidence",
+      "hold_252d": {
+        "excess_pct_yr": -1.85,
+        "t_stat": -1.01,
+        "first_half": -0.12,
+        "second_half": -3.57,
+        "avg_names": 189.2,
+        "days": 2385,
+        "from": "2017-09-13",
+        "to": "2026-12-03"
+      },
+      "verdict_252d": "no evidence"
+    },
+    "RV z-score > 2": {
+      "group": "sell",
+      "assumed_direction": -1,
+      "hold_5d": {
+        "excess_pct_yr": 25.56,
+        "t_stat": 1.59,
+        "first_half": 38.4,
+        "second_half": 12.74,
+        "avg_names": 20.5,
+        "days": 1337,
+        "from": "2019-10-11",
+        "to": "2026-12-03"
+      },
+      "verdict_5d": "no evidence",
+      "hold_63d": {
+        "excess_pct_yr": 7.76,
+        "t_stat": 1.24,
+        "first_half": 16.01,
+        "second_half": -0.48,
+        "avg_names": 48.3,
+        "days": 1733,
+        "from": "2019-10-11",
+        "to": "2026-12-03"
+      },
+      "verdict_63d": "no evidence",
+      "hold_252d": {
+        "excess_pct_yr": -0.82,
+        "t_stat": -0.25,
+        "first_half": 1.09,
+        "second_half": -2.74,
+        "avg_names": 102.7,
+        "days": 1820,
+        "from": "2019-10-11",
+        "to": "2026-12-03"
+      },
+      "verdict_252d": "no evidence"
+    }
+  },
+  "universe_return_pct_yr": 30.0,
+  "benchmark_return_pct_yr": 17.4,
+  "hindsight_premium_pct_yr": 12.6
+}
