@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10 01:13 UTC",
+ "updated": "2026-12-10 10:55 UTC",
  "note": "excess = ticker return minus equal-weight scanner universe over the same trading days, in %",
  "summary": {},
  "state": {
@@ -10,7 +10,7 @@
   "MU": "HOLD",
   "LSCC": "HOLD",
   "FIVN": "WATCH",
-  "AMD": "HOLD",
+  "AMD": "WATCH",
   "TEAM": "WATCH",
   "CRWD": "HOLD",
   "VLO": "FW BLOCKED",
@@ -26,7 +26,7 @@
   "INTU": "HOLD",
   "005930": "HOLD",
   "MRVL": "HOLD",
-  "MPWR": "WATCH",
+  "MPWR": "HOLD",
   "TSEM": "HOLD",
   "WDC": "HOLD",
   "STX": "HOLD",
@@ -52,7 +52,7 @@
   "MRNA": "HOLD",
   "ENPH": "HOLD",
   "ULTA": "HOLD",
-  "SNOW": "HOLD",
+  "SNOW": "WATCH",
   "APLD": "HOLD",
   "ADI": "HOLD",
   "TXN": "HOLD",
@@ -1224,6 +1224,30 @@
    "buy_score": 90,
    "sell_score": 8.6,
    "framework_score": 42,
+   "is_holding": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "AMD",
+   "label": "WATCH",
+   "from": "HOLD",
+   "date": "2026-12-09",
+   "price": 437.85,
+   "buy_score": 70,
+   "sell_score": 5.1,
+   "framework_score": 52,
+   "is_holding": true,
+   "outcomes": {}
+  },
+  {
+   "ticker": "SNOW",
+   "label": "WATCH",
+   "from": "HOLD",
+   "date": "2026-12-09",
+   "price": 292.24,
+   "buy_score": 70,
+   "sell_score": 0.0,
+   "framework_score": 46,
    "is_holding": false,
    "outcomes": {}
   }

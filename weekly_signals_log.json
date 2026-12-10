@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10 01:13 UTC",
+  "last_updated": "2026-12-10 10:55 UTC",
   "entries": [
     {
       "ticker": "MU",
@@ -70,12 +70,12 @@
       "framework_score": 67,
       "fdfv3": true,
       "is_holding": false,
-      "status": "active",
+      "status": "expired",
       "current_score": 60,
       "current_price": 1299.29,
-      "expire_reason": null,
-      "expire_detail": null,
-      "expired_at": null
+      "expire_reason": "trend_broken",
+      "expire_detail": "closed below the 200d MA",
+      "expired_at": "2026-12-10 10:55"
     },
     {
       "ticker": "TEAM",
@@ -129,7 +129,7 @@
       "is_holding": false,
       "status": "active",
       "current_score": 90,
-      "current_price": 47.18,
+      "current_price": 47.15,
       "expire_reason": null,
       "expire_detail": null,
       "expired_at": null
@@ -147,7 +147,7 @@
       "fdfv3": false,
       "is_holding": true,
       "status": "active",
-      "current_score": 65,
+      "current_score": 79,
       "current_price": 354.01,
       "expire_reason": null,
       "expire_detail": null,
@@ -167,7 +167,45 @@
       "is_holding": false,
       "status": "active",
       "current_score": 79,
-      "current_price": 27.59,
+      "current_price": 26.14,
+      "expire_reason": null,
+      "expire_detail": null,
+      "expired_at": null
+    },
+    {
+      "ticker": "AMD",
+      "signal_type": "WATCH",
+      "label": "WATCH",
+      "score": 70,
+      "sell_score": 5.1,
+      "timestamp": "2026-12-10 10:55",
+      "price": 437.85,
+      "dist_252h": -32.6,
+      "framework_score": 52,
+      "fdfv3": false,
+      "is_holding": true,
+      "status": "active",
+      "current_score": 70,
+      "current_price": 437.85,
+      "expire_reason": null,
+      "expire_detail": null,
+      "expired_at": null
+    },
+    {
+      "ticker": "SNOW",
+      "signal_type": "WATCH",
+      "label": "WATCH",
+      "score": 70,
+      "sell_score": 0.0,
+      "timestamp": "2026-12-10 10:55",
+      "price": 292.24,
+      "dist_252h": -20.8,
+      "framework_score": 46,
+      "fdfv3": false,
+      "is_holding": false,
+      "status": "active",
+      "current_score": 70,
+      "current_price": 292.24,
       "expire_reason": null,
       "expire_detail": null,
       "expired_at": null
