@@ -1,13 +1,13 @@
 {
   "health": {
-    "timestamp": "2026-12-07 09:20 UTC",
-    "tickers_checked": 8,
-    "new_signals": 1,
+    "timestamp": "2026-12-14 15:10 UTC",
+    "tickers_checked": 6,
+    "new_signals": 0,
     "total_signals": 3,
-    "expired_removed": 1,
+    "expired_removed": 0,
     "sue_threshold": 1.5,
     "hold_days": 60,
-    "elapsed_seconds": 113.0
+    "elapsed_seconds": 140.1
   },
   "signals": {
     "TTD": {
