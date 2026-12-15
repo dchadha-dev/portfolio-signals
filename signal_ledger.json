@@ -1,13 +1,30 @@
 {
- "updated": "2026-12-14 10:19 UTC",
+ "updated": "2026-12-15 08:08 UTC",
  "note": "excess = ticker return minus equal-weight scanner universe over the same trading days, in %",
- "summary": {},
+ "summary": {
+  "FW BLOCKED": {
+   "21": {
+    "n": 4,
+    "mean_excess": 6.21,
+    "median_excess": -2.79,
+    "hit_rate": 50.0
+   }
+  },
+  "WATCH": {
+   "21": {
+    "n": 4,
+    "mean_excess": -1.86,
+    "median_excess": -2.25,
+    "hit_rate": 25.0
+   }
+  }
+ },
  "state": {
   "DELL": "WATCH",
-  "HPE": "WATCH",
+  "HPE": "HOLD",
   "PANW": "HOLD",
   "ARKG": "FW BLOCKED",
-  "MU": "WATCH",
+  "MU": "HOLD",
   "LSCC": "HOLD",
   "FIVN": "WATCH",
   "AMD": "HOLD",
@@ -26,7 +43,7 @@
   "INTU": "HOLD",
   "005930": "HOLD",
   "MRVL": "HOLD",
-  "MPWR": "HOLD",
+  "MPWR": "WATCH",
   "TSEM": "HOLD",
   "WDC": "HOLD",
   "STX": "HOLD",
@@ -49,13 +66,13 @@
   "ANET": "HOLD",
   "BRKB": "HOLD",
   "ITX.MC": "HOLD",
-  "MRNA": "HOLD",
+  "MRNA": "WATCH",
   "ENPH": "HOLD",
   "ULTA": "HOLD",
   "SNOW": "WATCH",
   "APLD": "HOLD",
   "ADI": "HOLD",
-  "TXN": "HOLD",
+  "TXN": "WATCH",
   "MA": "HOLD",
   "V": "HOLD",
   "ICE": "HOLD",
@@ -277,7 +294,13 @@
    "sell_score": 4.5,
    "framework_score": 47,
    "is_holding": true,
-   "outcomes": {}
+   "outcomes": {
+    "21": {
+     "ret": -19.55,
+     "universe": -8.34,
+     "excess": -11.21
+    }
+   }
   },
   {
    "ticker": "HPE",
@@ -289,7 +312,13 @@
    "sell_score": 3.8,
    "framework_score": 32,
    "is_holding": false,
-   "outcomes": {}
+   "outcomes": {
+    "21": {
+     "ret": -17.36,
+     "universe": -8.34,
+     "excess": -9.03
+    }
+   }
   },
   {
    "ticker": "PANW",
@@ -301,7 +330,13 @@
    "sell_score": 1.3,
    "framework_score": 60,
    "is_holding": false,
-   "outcomes": {}
+   "outcomes": {
+    "21": {
+     "ret": 33.31,
+     "universe": -8.34,
+     "excess": 41.65
+    }
+   }
   },
   {
    "ticker": "ARKG",
@@ -313,7 +348,13 @@
    "sell_score": 8.9,
    "framework_score": 37,
    "is_holding": false,
-   "outcomes": {}
+   "outcomes": {
+    "21": {
+     "ret": -4.9,
+     "universe": -8.34,
+     "excess": 3.44
+    }
+   }
   },
   {
    "ticker": "MU",
@@ -349,7 +390,13 @@
    "sell_score": 2.6,
    "framework_score": 49,
    "is_holding": false,
-   "outcomes": {}
+   "outcomes": {
+    "21": {
+     "ret": -12.52,
+     "universe": -8.34,
+     "excess": -4.18
+    }
+   }
   },
   {
    "ticker": "AMD",
@@ -373,7 +420,13 @@
    "sell_score": 0.1,
    "framework_score": 54,
    "is_holding": true,
-   "outcomes": {}
+   "outcomes": {
+    "21": {
+     "ret": -18.5,
+     "universe": -8.34,
+     "excess": -10.16
+    }
+   }
   },
   {
    "ticker": "CRWD",
@@ -385,7 +438,13 @@
    "sell_score": 0.7,
    "framework_score": 67,
    "is_holding": false,
-   "outcomes": {}
+   "outcomes": {
+    "21": {
+     "ret": -1.1,
+     "universe": -8.34,
+     "excess": 7.24
+    }
+   }
   },
   {
    "ticker": "VLO",
@@ -421,7 +480,13 @@
    "sell_score": 5.7,
    "framework_score": 55,
    "is_holding": true,
-   "outcomes": {}
+   "outcomes": {
+    "21": {
+     "ret": -8.66,
+     "universe": -8.34,
+     "excess": -0.33
+    }
+   }
   },
   {
    "ticker": "CRM",
@@ -1308,6 +1373,42 @@
    "buy_score": 65,
    "sell_score": 3.6,
    "framework_score": 63,
+   "is_holding": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "TXN",
+   "label": "WATCH",
+   "from": "HOLD",
+   "date": "2026-12-14",
+   "price": 261.85,
+   "buy_score": 70,
+   "sell_score": 6.4,
+   "framework_score": 52,
+   "is_holding": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "MRNA",
+   "label": "WATCH",
+   "from": "HOLD",
+   "date": "2026-12-14",
+   "price": 227.175,
+   "buy_score": 65,
+   "sell_score": 0.0,
+   "framework_score": 21,
+   "is_holding": true,
+   "outcomes": {}
+  },
+  {
+   "ticker": "MPWR",
+   "label": "WATCH",
+   "from": "HOLD",
+   "date": "2026-12-14",
+   "price": 1288.3,
+   "buy_score": 60,
+   "sell_score": 4.9,
+   "framework_score": 68,
    "is_holding": false,
    "outcomes": {}
   }
