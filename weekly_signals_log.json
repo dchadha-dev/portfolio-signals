@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-15 16:18 UTC",
+  "last_updated": "2026-12-16 04:55 UTC",
   "entries": [
     {
       "ticker": "FIVN",
@@ -53,7 +53,7 @@
       "is_holding": false,
       "status": "active",
       "current_score": 70,
-      "current_price": 280.52,
+      "current_price": 278.1,
       "expire_reason": null,
       "expire_detail": null,
       "expired_at": null
@@ -72,7 +72,7 @@
       "is_holding": false,
       "status": "active",
       "current_score": 65,
-      "current_price": 232.51,
+      "current_price": 227.34,
       "expire_reason": null,
       "expire_detail": null,
       "expired_at": null
@@ -91,7 +91,7 @@
       "is_holding": false,
       "status": "active",
       "current_score": 65,
-      "current_price": 24.87,
+      "current_price": 24.66,
       "expire_reason": null,
       "expire_detail": null,
       "expired_at": null
@@ -110,7 +110,7 @@
       "is_holding": false,
       "status": "active",
       "current_score": 60,
-      "current_price": 1305.74,
+      "current_price": 1288.3,
       "expire_reason": null,
       "expire_detail": null,
       "expired_at": null
@@ -167,7 +167,7 @@
       "is_holding": false,
       "status": "active",
       "current_score": 70,
-      "current_price": 262.36,
+      "current_price": 261.85,
       "expire_reason": null,
       "expire_detail": null,
       "expired_at": null
@@ -186,7 +186,7 @@
       "is_holding": true,
       "status": "active",
       "current_score": 65,
-      "current_price": 302.51,
+      "current_price": 298.3,
       "expire_reason": null,
       "expire_detail": null,
       "expired_at": null
@@ -205,7 +205,7 @@
       "is_holding": true,
       "status": "active",
       "current_score": 65,
-      "current_price": 223.73,
+      "current_price": 218.63,
       "expire_reason": null,
       "expire_detail": null,
       "expired_at": null
@@ -222,12 +222,12 @@
       "framework_score": 72,
       "fdfv3": false,
       "is_holding": true,
-      "status": "active",
+      "status": "expired",
       "current_score": 70,
       "current_price": 770,
-      "expire_reason": null,
-      "expire_detail": null,
-      "expired_at": null
+      "expire_reason": "trend_broken",
+      "expire_detail": "closed below the 200d MA",
+      "expired_at": "2026-12-16 04:55"
     },
     {
       "ticker": "VLO",
@@ -242,8 +242,8 @@
       "fdfv3": false,
       "is_holding": false,
       "status": "active",
-      "current_score": 70,
-      "current_price": 325.2,
+      "current_score": 90,
+      "current_price": 331.09,
       "expire_reason": null,
       "expire_detail": null,
       "expired_at": null
@@ -260,12 +260,12 @@
       "framework_score": 42,
       "fdfv3": false,
       "is_holding": false,
-      "status": "active",
+      "status": "expired",
       "current_score": 70,
       "current_price": 42.77,
-      "expire_reason": null,
-      "expire_detail": null,
-      "expired_at": null
+      "expire_reason": "trend_broken",
+      "expire_detail": "closed below the 200d MA",
+      "expired_at": "2026-12-16 04:55"
     },
     {
       "ticker": "CPRT",
@@ -280,8 +280,27 @@
       "fdfv3": false,
       "is_holding": true,
       "status": "active",
+      "current_score": 55,
+      "current_price": 32.73,
+      "expire_reason": null,
+      "expire_detail": null,
+      "expired_at": null
+    },
+    {
+      "ticker": "NET",
+      "signal_type": "WATCH",
+      "label": "WATCH",
+      "score": 65,
+      "sell_score": 3.4,
+      "timestamp": "2026-12-16 04:55",
+      "price": 311.54,
+      "dist_252h": -18.9,
+      "framework_score": 63,
+      "fdfv3": false,
+      "is_holding": false,
+      "status": "active",
       "current_score": 65,
-      "current_price": 32.79,
+      "current_price": 311.54,
       "expire_reason": null,
       "expire_detail": null,
       "expired_at": null

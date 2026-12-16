@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15 16:18 UTC",
+ "updated": "2026-12-16 04:55 UTC",
  "note": "excess = ticker return minus equal-weight scanner universe over the same trading days, in %",
  "summary": {
   "FW BLOCKED": {
@@ -21,16 +21,16 @@
  },
  "state": {
   "DELL": "WATCH",
-  "HPE": "WATCH",
+  "HPE": "HOLD",
   "PANW": "HOLD",
   "ARKG": "FW BLOCKED",
-  "MU": "WATCH",
+  "MU": "HOLD",
   "LSCC": "HOLD",
   "FIVN": "WATCH",
   "AMD": "HOLD",
   "TEAM": "HOLD",
   "CRWD": "WATCH",
-  "VLO": "WATCH",
+  "VLO": "FW BLOCKED",
   "CSCO": "HOLD",
   "QTUM": "HOLD",
   "CRM": "HOLD",
@@ -108,7 +108,7 @@
   "NVO": "HOLD",
   "TSLA": "HOLD",
   "KLAC": "HOLD",
-  "CPRT": "WATCH",
+  "CPRT": "HOLD",
   "QCOM": "HOLD",
   "ARM": "HOLD",
   "ALAB": "HOLD",
@@ -151,7 +151,7 @@
   "GME": "HOLD",
   "URTH": "HOLD",
   "XLB": "HOLD",
-  "NET": "HOLD",
+  "NET": "WATCH",
   "RCL": "HOLD",
   "VRT": "HOLD",
   "MSCI": "HOLD",
@@ -1512,6 +1512,30 @@
    "sell_score": 3.9,
    "framework_score": 72,
    "is_holding": true,
+   "outcomes": {}
+  },
+  {
+   "ticker": "VLO",
+   "label": "FW BLOCKED",
+   "from": "WATCH",
+   "date": "2026-12-14",
+   "price": 331.09,
+   "buy_score": 90,
+   "sell_score": 0.0,
+   "framework_score": 33,
+   "is_holding": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "NET",
+   "label": "WATCH",
+   "from": "HOLD",
+   "date": "2026-12-14",
+   "price": 311.54,
+   "buy_score": 65,
+   "sell_score": 3.4,
+   "framework_score": 63,
+   "is_holding": false,
    "outcomes": {}
   }
  ]
