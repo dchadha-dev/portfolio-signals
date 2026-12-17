@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 20:07 UTC",
+ "updated": "2026-12-17 02:56 UTC",
  "note": "excess = ticker return minus equal-weight scanner universe over the same trading days, in %",
  "summary": {
   "FW BLOCKED": {
@@ -108,7 +108,7 @@
   "NVO": "HOLD",
   "TSLA": "HOLD",
   "KLAC": "HOLD",
-  "CPRT": "HOLD",
+  "CPRT": "WATCH",
   "QCOM": "HOLD",
   "ARM": "HOLD",
   "ALAB": "HOLD",
@@ -1590,6 +1590,18 @@
    "sell_score": 7.8,
    "framework_score": 42,
    "is_holding": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "CPRT",
+   "label": "WATCH",
+   "from": "HOLD",
+   "date": "2026-12-16",
+   "price": 32.84,
+   "buy_score": 65,
+   "sell_score": 3.7,
+   "framework_score": 72,
+   "is_holding": true,
    "outcomes": {}
   }
  ]
