@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18 01:51 UTC",
+ "updated": "2026-12-18 16:34 UTC",
  "note": "excess = ticker return minus equal-weight scanner universe over the same trading days, in %",
  "summary": {
   "BUY": {
@@ -20,27 +20,27 @@
   },
   "WATCH": {
    "21": {
-    "n": 16,
-    "mean_excess": 4.81,
-    "median_excess": 1.9,
-    "hit_rate": 50.0
+    "n": 23,
+    "mean_excess": 10.63,
+    "median_excess": 6.64,
+    "hit_rate": 60.9
    }
   }
  },
  "state": {
   "DELL": "WATCH",
-  "HPE": "WATCH",
+  "HPE": "FW BLOCKED",
   "PANW": "HOLD",
-  "ARKG": "FW BLOCKED",
+  "ARKG": "WATCH",
   "MU": "WATCH",
   "LSCC": "HOLD",
   "FIVN": "WATCH",
-  "AMD": "WATCH",
+  "AMD": "FW BLOCKED",
   "TEAM": "HOLD",
-  "CRWD": "WATCH",
+  "CRWD": "HOLD",
   "VLO": "FW BLOCKED",
   "CSCO": "HOLD",
-  "QTUM": "HOLD",
+  "QTUM": "WATCH",
   "CRM": "HOLD",
   "LLY": "HOLD",
   "TMO": "HOLD",
@@ -74,10 +74,10 @@
   "ANET": "HOLD",
   "BRKB": "HOLD",
   "ITX.MC": "HOLD",
-  "MRNA": "WATCH",
+  "MRNA": "HOLD",
   "ENPH": "HOLD",
   "ULTA": "HOLD",
-  "SNOW": "WATCH",
+  "SNOW": "HOLD",
   "APLD": "HOLD",
   "ADI": "HOLD",
   "TXN": "HOLD",
@@ -128,7 +128,7 @@
   "ACLS": "HOLD",
   "APP": "HOLD",
   "CDNS": "HOLD",
-  "COHR": "HOLD",
+  "COHR": "WATCH",
   "GLW": "HOLD",
   "ADBE": "HOLD",
   "IBKR": "HOLD",
@@ -155,7 +155,7 @@
   "NVDA": "HOLD",
   "META": "HOLD",
   "SHOP": "HOLD",
-  "DDOG": "HOLD",
+  "DDOG": "WATCH",
   "GME": "HOLD",
   "URTH": "HOLD",
   "XLB": "HOLD",
@@ -268,7 +268,7 @@
   "IDXX": "HOLD",
   "KNSL": "HOLD",
   "SPOT": "HOLD",
-  "VEEV": "HOLD",
+  "VEEV": "WATCH",
   "MEDP": "HOLD",
   "HEI": "HOLD",
   "SPGI": "HOLD",
@@ -734,7 +734,13 @@
    "sell_score": 5.0,
    "framework_score": 47,
    "is_holding": false,
-   "outcomes": {}
+   "outcomes": {
+    "21": {
+     "ret": 68.51,
+     "universe": 2.03,
+     "excess": 66.48
+    }
+   }
   },
   {
    "ticker": "AMD",
@@ -746,7 +752,13 @@
    "sell_score": 7.4,
    "framework_score": 50,
    "is_holding": true,
-   "outcomes": {}
+   "outcomes": {
+    "21": {
+     "ret": -5.05,
+     "universe": 2.03,
+     "excess": -7.08
+    }
+   }
   },
   {
    "ticker": "PANW",
@@ -758,7 +770,13 @@
    "sell_score": 1.8,
    "framework_score": 53,
    "is_holding": false,
-   "outcomes": {}
+   "outcomes": {
+    "21": {
+     "ret": 45.82,
+     "universe": 2.03,
+     "excess": 43.79
+    }
+   }
   },
   {
    "ticker": "CRWD",
@@ -770,7 +788,13 @@
    "sell_score": 0.4,
    "framework_score": 66,
    "is_holding": false,
-   "outcomes": {}
+   "outcomes": {
+    "21": {
+     "ret": 9.49,
+     "universe": 2.03,
+     "excess": 7.46
+    }
+   }
   },
   {
    "ticker": "AMD",
@@ -794,7 +818,13 @@
    "sell_score": 1.5,
    "framework_score": 53,
    "is_holding": false,
-   "outcomes": {}
+   "outcomes": {
+    "21": {
+     "ret": 45.82,
+     "universe": 2.03,
+     "excess": 43.79
+    }
+   }
   },
   {
    "ticker": "CRWD",
@@ -806,7 +836,13 @@
    "sell_score": 0.4,
    "framework_score": 66,
    "is_holding": false,
-   "outcomes": {}
+   "outcomes": {
+    "21": {
+     "ret": 9.49,
+     "universe": 2.03,
+     "excess": 7.46
+    }
+   }
   },
   {
    "ticker": "FIVN",
@@ -818,7 +854,13 @@
    "sell_score": 1.0,
    "framework_score": 36,
    "is_holding": false,
-   "outcomes": {}
+   "outcomes": {
+    "21": {
+     "ret": 7.67,
+     "universe": 2.03,
+     "excess": 5.64
+    }
+   }
   },
   {
    "ticker": "NET",
@@ -1801,6 +1843,90 @@
    "buy_score": 65,
    "sell_score": 5.3,
    "framework_score": 66,
+   "is_holding": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "HPE",
+   "label": "FW BLOCKED",
+   "from": "WATCH",
+   "date": "2026-12-18",
+   "price": 47.83,
+   "buy_score": 90,
+   "sell_score": 8.6,
+   "framework_score": 42,
+   "is_holding": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "AMD",
+   "label": "FW BLOCKED",
+   "from": "WATCH",
+   "date": "2026-12-18",
+   "price": 503.37,
+   "buy_score": 80,
+   "sell_score": 4.9,
+   "framework_score": 50,
+   "is_holding": true,
+   "outcomes": {}
+  },
+  {
+   "ticker": "DDOG",
+   "label": "WATCH",
+   "from": "HOLD",
+   "date": "2026-12-18",
+   "price": 202.205,
+   "buy_score": 70,
+   "sell_score": 1.8,
+   "framework_score": 65,
+   "is_holding": true,
+   "outcomes": {}
+  },
+  {
+   "ticker": "QTUM",
+   "label": "WATCH",
+   "from": "HOLD",
+   "date": "2026-12-18",
+   "price": 132.68,
+   "buy_score": 70,
+   "sell_score": 4.4,
+   "framework_score": 87,
+   "is_holding": true,
+   "outcomes": {}
+  },
+  {
+   "ticker": "COHR",
+   "label": "WATCH",
+   "from": "HOLD",
+   "date": "2026-12-18",
+   "price": 289.6,
+   "buy_score": 70,
+   "sell_score": 3.0,
+   "framework_score": 46,
+   "is_holding": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "VEEV",
+   "label": "WATCH",
+   "from": "HOLD",
+   "date": "2026-12-18",
+   "price": 272.815,
+   "buy_score": 65,
+   "sell_score": 0.0,
+   "framework_score": 66,
+   "is_holding": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "ARKG",
+   "label": "WATCH",
+   "from": "FW BLOCKED",
+   "date": "2026-12-18",
+   "price": 46.75,
+   "buy_score": 65,
+   "sell_score": 0.9,
+   "framework_score": 31,
    "is_holding": false,
    "outcomes": {}
   }
