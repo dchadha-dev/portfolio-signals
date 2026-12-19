@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18 16:34 UTC",
+ "updated": "2026-12-19 01:47 UTC",
  "note": "excess = ticker return minus equal-weight scanner universe over the same trading days, in %",
  "summary": {
   "BUY": {
@@ -32,7 +32,7 @@
   "HPE": "FW BLOCKED",
   "PANW": "HOLD",
   "ARKG": "WATCH",
-  "MU": "WATCH",
+  "MU": "BUY",
   "LSCC": "HOLD",
   "FIVN": "WATCH",
   "AMD": "FW BLOCKED",
@@ -40,7 +40,7 @@
   "CRWD": "HOLD",
   "VLO": "FW BLOCKED",
   "CSCO": "HOLD",
-  "QTUM": "WATCH",
+  "QTUM": "HOLD",
   "CRM": "HOLD",
   "LLY": "HOLD",
   "TMO": "HOLD",
@@ -77,7 +77,7 @@
   "MRNA": "HOLD",
   "ENPH": "HOLD",
   "ULTA": "HOLD",
-  "SNOW": "HOLD",
+  "SNOW": "WATCH",
   "APLD": "HOLD",
   "ADI": "HOLD",
   "TXN": "HOLD",
@@ -116,7 +116,7 @@
   "NVO": "HOLD",
   "TSLA": "HOLD",
   "KLAC": "HOLD",
-  "CPRT": "WATCH",
+  "CPRT": "HOLD",
   "QCOM": "HOLD",
   "ARM": "HOLD",
   "ALAB": "HOLD",
@@ -268,7 +268,7 @@
   "IDXX": "HOLD",
   "KNSL": "HOLD",
   "SPOT": "HOLD",
-  "VEEV": "WATCH",
+  "VEEV": "HOLD",
   "MEDP": "HOLD",
   "HEI": "HOLD",
   "SPGI": "HOLD",
@@ -1927,6 +1927,30 @@
    "buy_score": 65,
    "sell_score": 0.9,
    "framework_score": 31,
+   "is_holding": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "MU",
+   "label": "BUY",
+   "from": "WATCH",
+   "date": "2026-12-17",
+   "price": 859.81,
+   "buy_score": 90,
+   "sell_score": 4.9,
+   "framework_score": 72,
+   "is_holding": true,
+   "outcomes": {}
+  },
+  {
+   "ticker": "SNOW",
+   "label": "WATCH",
+   "from": "HOLD",
+   "date": "2026-12-17",
+   "price": 285.05,
+   "buy_score": 70,
+   "sell_score": 0.0,
+   "framework_score": 46,
    "is_holding": false,
    "outcomes": {}
   }
